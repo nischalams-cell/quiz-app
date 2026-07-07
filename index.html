@@ -3,40 +3,74 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Interactive Quiz Application">
     <title>Quiz App</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-<div class="app">
+    <main class="app">
 
-    <h1>Quiz App</h1>
+        <header>
+            <h1>📝 Quiz Application</h1>
+            <p class="subtitle">Test your knowledge and improve your score!</p>
+        </header>
 
-    <div id="quiz">
+        <!-- Quiz Section -->
+        <section id="quiz">
 
-        <h2 id="question">Question here</h2>
+            <div class="question-box">
+                <h2 id="question">
+                    Question will appear here
+                </h2>
+            </div>
 
-        <div id="options">
-            <button class="btn"></button>
-            <button class="btn"></button>
-            <button class="btn"></button>
-            <button class="btn"></button>
-        </div>
+            <div id="options" class="options">
 
-        <button id="nextBtn">Next</button>
+                <button class="btn"></button>
 
-        <p id="progress"></p>
+                <button class="btn"></button>
 
-    </div>
+                <button class="btn"></button>
 
-    <div id="result" class="hide">
-        <h2>Your Score</h2>
-        <p id="score"></p>
-        <button onclick="restartQuiz()">Restart</button>
-    </div>
+                <button class="btn"></button>
 
-</div>
+            </div>
 
-<script src="script.js"></script>
+            <div class="quiz-footer">
+
+                <p id="progress">
+                    Question 1 of 10
+                </p>
+
+                <button id="nextBtn">
+                    Next →
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- Result Section -->
+        <section id="result" class="hide">
+
+            <h2>🎉 Quiz Completed!</h2>
+
+            <p id="score">
+                Your Score: 0 / 10
+            </p>
+
+            <button id="restartBtn" onclick="restartQuiz()">
+                Restart Quiz
+            </button>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
 </body>
 </html>
